@@ -1,0 +1,9 @@
+# Claude Code settings
+.claude/
+
+# Java compiled output
+*.class
+
+# OS files
+.DS_Store
+Thumbs.db
